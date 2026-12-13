@@ -1,15 +1,14 @@
-enum class TypeTransaction{Depot,Retrait,VirementEntrant,VirementSortant};
-class Transaction{
-
+#pragma once
+enum class TypeTransaction { Depot, Retrait, VirementEntrant, VirementSortant };
+class Transaction {
+private:
     TypeTransaction type;
     double montant;
     int NumeroCompte;
-    Transaction(){
-        type = TypeTransaction(0);
-        montant = 0;
-        NumeroCompte = 0;
-    }
-    double getmontant();
-    double setmontant(double montant);
 
+public:
+    Transaction();
+    Transaction(TypeTransaction type, double montant, int NumeroCompte);
+    double getmontant() const;
+    void setmontant(double montant);
 };

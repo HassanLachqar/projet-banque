@@ -1,4 +1,3 @@
-
 #pragma once
 
 #include <string>
@@ -10,8 +9,8 @@ private:
     double solde;
 
 public:
+    Compte();
     Compte(int numero, const std::string& titulaire, double depotInitial = 0.0);
-
     int getNumero() const;
     std::string getTitulaire() const;
     double getSolde() const;

@@ -1,9 +1,7 @@
-
 #include "Compte.h"
+Compte::Compte():numero(0),titulaire("inconnu"),solde(0.0){};
 
-Compte::Compte(int numero, const std::string& titulaire, double depotInitial)
-    : numero(numero), titulaire(titulaire), solde(depotInitial) {
-}
+Compte::Compte(int numero, const std::string& titulaire, double depotInitial)    : numero(numero), titulaire(titulaire), solde(depotInitial) {};
 
 int Compte::getNumero() const {
     return numero;
